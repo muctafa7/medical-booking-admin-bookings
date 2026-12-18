@@ -1,0 +1,52 @@
+/* admin-bookings */
+
+.bookings-table thead th {
+    font-size: .8rem;
+    font-weight: 600;
+    color: var(--bs-secondary-color);
+    white-space: nowrap;
+    background: var(--bs-tertiary-bg);
+}
+
+.bookings-table td {
+    vertical-align: middle;
+}
+
+.bookings-table .badge,
+.booking-card .badge {
+    font-weight: 600;
+}
+
+.bookings-empty-icon {
+    font-size: 2.5rem;
+    color: var(--brand);
+    opacity: .55;
+}
+
+/* شريط ملوّن على جانب كارت الحجز حسب الحالة */
+.booking-card {
+    border-inline-start: 4px solid var(--bs-border-color);
+}
+
+.booking-card[data-status="pending"] {
+    border-inline-start-color: var(--bs-warning);
+}
+
+.booking-card[data-status="confirmed"] {
+    border-inline-start-color: var(--bs-success);
+}
+
+.booking-card[data-status="cancelled"] {
+    border-inline-start-color: var(--bs-secondary);
+}
+
+.booking-card[data-status="completed"] {
+    border-inline-start-color: var(--bs-primary);
+}
+
+@media (max-width: 991.98px) {
+    .booking-card dl {
+        margin-bottom: 0;
+    }
+}
+ 
